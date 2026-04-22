@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=48&duration=3500&pause=300&color=4F8CC9&center=true&vCenter=true&multiline=true&repeat=false&width=1000&height=120&lines=Hey+there+👋;I'm+Vansh+Bhatiya;I+build+things+that+actually+matter" />
+<img src="https://readme-typing-svg.demolab.com?font=Indica&duration=3000&pause=500&width=435&lines=Hey+there+%F0%9F%91%8B+;I'm+Vansh+Bhatiya+;I+build+things+that+actually+matter" alt="Typing SVG" />
 
 <br><br>
 
@@ -15,11 +15,11 @@
 <br>
 
 <!-- Optional aesthetic GIF -->
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" height="40" />
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" height="400" />
 
 <br><br>
 
-<a href="https://linkedin.com/in/vansh-bhatiya" target="_blank">
+<a href="https://linkedin.com/in/vansh-bhatiya-968113234" target="_blank">
   <img src="https://img.shields.io/badge/linkedin-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
